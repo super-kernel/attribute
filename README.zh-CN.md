@@ -138,7 +138,7 @@ php bin/welcome.php
 
 ## 文档
 
-开发者文档用完整示例介绍每一个注解、它的参数和检查，以及解释它的包：[SuperKernel Attribute](https://github.com/super-kernel/.github/blob/main/docs/components/attribute.zh-CN.md)。
+开发者文档用完整示例介绍每一个注解、它的参数和检查，以及解释它的包：[SuperKernel Attribute](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/attribute.md)。
 
 ## 许可证
 
