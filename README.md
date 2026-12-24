@@ -138,7 +138,7 @@ It prints `Hello, SuperKernel!`.
 
 ## Documentation
 
-The developer documentation describes every Attribute, its parameters and checks, and the package that interprets it, with complete examples: [SuperKernel Attribute](https://github.com/super-kernel/.github/blob/main/docs/components/attribute.md).
+The developer documentation describes every Attribute, its parameters and checks, and the package that interprets it, with complete examples: [SuperKernel Attribute](https://github.com/super-kernel/.github/blob/main/docs/en/components/attribute.md).
 
 ## License
 
