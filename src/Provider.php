@@ -9,11 +9,17 @@ use InvalidArgumentException;
 
 use function str_contains;
 
+/**
+ * Registers the annotated class as the implementation that super-kernel/di creates for the container entry
+ * `className`, or as a class created by DI when `className` names the class itself.
+ */
 #[Attribute(Attribute::TARGET_CLASS)]
 final readonly class Provider
 {
     /**
      * @param class-string $className
+     *
+     * @throws InvalidArgumentException When the class name is empty or contains a NUL byte
      */
     public function __construct(public string $className)
     {

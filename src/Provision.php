@@ -10,6 +10,10 @@ use InvalidArgumentException;
 use function array_values;
 use function str_contains;
 
+/**
+ * Marks a method whose return value super-kernel/config registers as a container entry, under its return type or the
+ * given names.
+ */
 #[Attribute(Attribute::TARGET_METHOD)]
 final readonly class Provision
 {
