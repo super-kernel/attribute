@@ -109,7 +109,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/welcome.php
+skernel php bin/welcome.php
 ```
 
 It prints `Hello, SuperKernel!`.

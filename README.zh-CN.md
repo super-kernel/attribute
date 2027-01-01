@@ -109,7 +109,7 @@ echo ApplicationContext::getContainer()->get(Welcome::class)->message(), PHP_EOL
 
 ```bash
 skernel build
-php bin/welcome.php
+skernel php bin/welcome.php
 ```
 
 它会打印 `Hello, SuperKernel!`。
